@@ -1,0 +1,7 @@
+{
+  "name": "Just Math",
+  "description": "Une plateforme éducative interactive pour apprendre les mathématiques par le mouvement.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
